@@ -1,7 +1,7 @@
 {
-  "name": "gulp-boilerplate",
+  "name": "2048-game",
   "version": "1.0.0",
-  "description": "Frontend boilerplate based on gulp",
+  "description": "Classic 2048 puzzle game built with vanilla JavaScript, HTML and SCSS",
   "scripts": {
     "init": "mate-scripts init",
     "start": "mate-scripts start",
@@ -14,7 +14,7 @@
     "test": "npm run lint && npm run test:only"
   },
   "keywords": [],
-  "author": "Mate Academy",
+  "author": "Roman Yamshchikov",
   "license": "GPL-3.0",
   "devDependencies": {
     "@linthtml/linthtml": "^0.9.6",
