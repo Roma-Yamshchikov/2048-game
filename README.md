@@ -13,7 +13,7 @@ Classic 2048 puzzle game built with vanilla JavaScript, HTML and SCSS.
 
 ## How to play
 - Press **Start** to begin
-- Use the **arrow keys** to move the tiles
+- Use the **arrow keys** on desktop or **swipe** on mobile to move the tiles
 - Tiles with the same number merge into one
 - Reach the **2048** tile to win
 
