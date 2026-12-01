@@ -1,9 +1,6 @@
 'use strict';
 
 const Game = require('../modules/Game.class');
-// Uncomment the next lines to use your game instance in the browser
-
-// Write your code here
 
 const game = new Game();
 
@@ -65,6 +62,40 @@ document.addEventListener('keydown', (evt) => {
       break;
     default:
       return;
+  }
+
+  render();
+});
+
+const field = document.querySelector('.game-field');
+const MIN_SWIPE = 30;
+
+let startX = 0;
+let startY = 0;
+
+field.addEventListener('touchstart', (evt) => {
+  startX = evt.touches[0].clientX;
+  startY = evt.touches[0].clientY;
+});
+
+field.addEventListener('touchend', (evt) => {
+  const dx = evt.changedTouches[0].clientX - startX;
+  const dy = evt.changedTouches[0].clientY - startY;
+
+  if (Math.max(Math.abs(dx), Math.abs(dy)) < MIN_SWIPE) {
+    return;
+  }
+
+  if (Math.abs(dx) > Math.abs(dy)) {
+    if (dx > 0) {
+      game.moveRight();
+    } else {
+      game.moveLeft();
+    }
+  } else if (dy > 0) {
+    game.moveDown();
+  } else {
+    game.moveUp();
   }
 
   render();
