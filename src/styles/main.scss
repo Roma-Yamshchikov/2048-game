@@ -136,7 +136,10 @@ h1 {
   width: 75px;
   height: 75px;
 
-  transition: 0.25s ease background;
+  transition:
+    background-color 0.25s ease,
+    transform 0.25s ease;
+  will-change: transform;
 }
 
 .start {
@@ -145,6 +148,7 @@ h1 {
 
   &:hover {
     background: #179921;
+    transform: scale(1.03);
   }
 }
 
@@ -153,6 +157,7 @@ h1 {
 
   &:hover {
     background: #f87474;
+    transform: scale(1.03);
   }
 }
 
