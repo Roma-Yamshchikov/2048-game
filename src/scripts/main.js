@@ -73,14 +73,14 @@ const MIN_SWIPE = 30;
 let startX = 0;
 let startY = 0;
 
-field.addEventListener('touchstart', (evt) => {
-  startX = evt.touches[0].clientX;
-  startY = evt.touches[0].clientY;
+field.addEventListener('pointerdown', (evt) => {
+  startX = evt.clientX;
+  startY = evt.clientY;
 });
 
-field.addEventListener('touchend', (evt) => {
-  const dx = evt.changedTouches[0].clientX - startX;
-  const dy = evt.changedTouches[0].clientY - startY;
+field.addEventListener('pointerup', (evt) => {
+  const dx = evt.clientX - startX;
+  const dy = evt.clientY - startY;
 
   if (Math.max(Math.abs(dx), Math.abs(dy)) < MIN_SWIPE) {
     return;
